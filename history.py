@@ -66,8 +66,8 @@ if "messages" not in st.session_state:
 
 # ============ กำหนด Page Config ============
 st.set_page_config(
-    page_title="LLM Chatbot",
-    page_icon="🤖",
+    page_title="Pearry Bot",
+    page_icon="🐔",
     layout="wide"
 )
 
@@ -125,7 +125,7 @@ with st.sidebar:
     st.caption(f"🆔 ID ปัจจุบัน: {st.session_state.chat_id[:8]}...")
 
 # ============ หน้าหลัก - แสดงบทสนทนา ============
-st.title("🤖 LLM Chatbot")
+st.title("Pearry Bot chicken")
 st.caption("พัฒนาด้วย Google Gemini AI")
 
 # แสดงบทสนทนาเก่า
@@ -183,4 +183,5 @@ if len(st.session_state.messages) == 0:
                 
                 st.session_state.messages.append({"role": "assistant", "content": response})
                 save_chat(st.session_state.chat_id, st.session_state.messages)
+
                 st.rerun()
